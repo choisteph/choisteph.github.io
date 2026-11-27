@@ -3,7 +3,7 @@ import SkillGroup, { type SkillProps } from "./SkillGroup";
 import california from "../assets/california.png";
 import california2 from "../assets/california-2.png";
 import california3 from "../assets/california-3.png";
-import { Slide } from "react-slideshow-image";
+// import { Slide } from "react-slideshow-image";
 import { motion } from "motion/react";
 import { type RouteTransitionProps } from "../App";
 

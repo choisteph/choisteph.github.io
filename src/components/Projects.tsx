@@ -132,7 +132,7 @@ export default function Projects({
   animate,
   ...props
 }: RouteTransitionProps) {
-  const dateOrganizedProjects = allProjects.sort((a,b) => {
+  allProjects.sort((a,b) => {
     return +b.projectYear - +a.projectYear
   });
   return (

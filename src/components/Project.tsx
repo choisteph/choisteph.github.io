@@ -1,4 +1,4 @@
-import SkillPill from "./SkillPill";
+// import SkillPill from "./SkillPill";
 import "../styles/project.css";
 import { Link } from "react-router-dom";
 

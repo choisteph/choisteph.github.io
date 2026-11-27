@@ -4,7 +4,6 @@ import { Link } from "react-router-dom";
 import { featuredProjectList } from "./Projects";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faLinkedin,
   faAngular,
   faReact,
 } from "@fortawesome/free-brands-svg-icons";
