@@ -73,11 +73,11 @@ const toolList: SkillGroupList = [
   },
 ];
 
-const slideImages: SlideProps[] = [
-  { slideUrl: california },
-  { slideUrl: california2 },
-  { slideUrl: california3 },
-];
+// const slideImages: SlideProps[] = [
+//   { slideUrl: california },
+//   { slideUrl: california2 },
+//   { slideUrl: california3 },
+// ];
 
 export default function About({
   initial,

@@ -2,7 +2,7 @@ import CaseStudy from "./CaseStudy";
 import "../styles/home.css";
 import { Link } from "react-router-dom";
 import { featuredProjectList } from "./Projects";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+// import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faAngular,
   faReact,
