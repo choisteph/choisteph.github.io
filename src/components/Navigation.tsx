@@ -7,7 +7,7 @@ export default function Navigation() {
       <span className="decoration">//</span>
       <NavLink to="/">home</NavLink>
       <span className="decoration">//</span>
-      <NavLink to="/projects">featured projects</NavLink>
+      <NavLink to="/projects">projects</NavLink>
       <span className="decoration">//</span>
       <NavLink to="/about">about</NavLink>
       <span className="decoration">//</span>

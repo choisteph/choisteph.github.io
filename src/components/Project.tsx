@@ -1,33 +1,40 @@
 import SkillPill from "./SkillPill";
 import "../styles/project.css";
+import { Link } from "react-router-dom";
 
 export type ProjectProps = {
   projectName: string;
-  projectDetails: string;
-  projectSummary: string;
+  projectDetails?: string;
+  projectSummary?: string;
+  projectYear: Date;
   projectDeckLink: string;
-  projectCompetencies: string[];
+  projectCompetencies?: string[];
   projectImg?: string;
+  isDeck: boolean;
 };
 
 export default function Project({
   projectName,
-  projectDetails,
-  projectCompetencies,
-  projectImg,
+  projectDeckLink,
+  projectYear,
+  isDeck
 }: ProjectProps) {
+  const dateString = projectYear.getFullYear().toString();
   return (
     <div className="project">
+      <div className="project-decorator">
+        <p>{dateString}</p>
+      </div>
       <div className="project-label">
-        <img className="project-img" src={projectImg} />
-        <h2 className="project-name">{projectName}</h2>
+        <Link
+          to={projectDeckLink}
+          target="_blank"
+          className="project-link"
+        >
+          {projectName}
+        </Link>      
       </div>
-      <div className="project-competencies">
-        {projectCompetencies.map((competency, idx) => (
-          <SkillPill key={idx} skillName={competency} />
-        ))}
-      </div>
-      <p>{projectDetails}</p>
+      {isDeck && <span>(deck)</span>}
     </div>
   );
 }

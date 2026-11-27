@@ -133,7 +133,7 @@ export default function About({
           </div>
         </div>
       </section>
-      <section className="about--personal-details-section">
+      {/* <section className="about--personal-details-section">
         <div className="about--personal-details">
           <div className="slide-container">
             <Slide
@@ -156,14 +156,13 @@ export default function About({
           </div>
 
           <div>
-            <p>Currently based in the Bay Area in sunny California.☀️</p>
+            <p>Currently chasing my dreams in Tokyo, Japan.</p>
             <p>
-              I like to go on hikes around the Bay in my free time and enjoy
-              crocheting and listening to music.
+              I like to attend concerts, draw, and go on small excursions.
             </p>
           </div>
         </div>
-      </section>
+      </section> */}
     </motion.div>
   );
 }

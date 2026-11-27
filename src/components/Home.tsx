@@ -1,7 +1,7 @@
 import CaseStudy from "./CaseStudy";
 import "../styles/home.css";
 import { Link } from "react-router-dom";
-import { projectList } from "./Projects";
+import { featuredProjectList } from "./Projects";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faLinkedin,
@@ -31,7 +31,7 @@ export default function Home({
     >
       <p className="tagline">Hello, I'm Stephanie!</p>
       <h1>
-        I'm a product designer with a background in engineering and user
+        I'm a designer with a background in engineering and user
         research.
       </h1>
       <div className="home--proficiency-section">
@@ -44,8 +44,10 @@ export default function Home({
           />
         </div>
       </div>
+      <div className="home--project-headings">
+        <h2>Featured Projects:</h2>
       <div className="home--project-previews">
-        {projectList.map((proj, idx) => (
+        {featuredProjectList.map((proj, idx) => (
           <CaseStudy
             key={idx}
             projectName={proj.projectName}
@@ -57,19 +59,21 @@ export default function Home({
           />
         ))}
       </div>
+      </div>
       <div className="home--contact-info">
         <h3>
           Contact me at{" "}
           <Link className="home--mailto" to="mailto:stephjchoi@gmail.com">
             stephjchoi@gmail.com
-          </Link>{" "}
+          </Link>
+          {/* {" "}
           or on{" "}
           <Link to="https://www.linkedin.com/in/stephjchoi/" target="_blank">
             <FontAwesomeIcon
               className="home--external-icon"
               icon={faLinkedin}
             />
-          </Link>
+          </Link> */}
           .
         </h3>
       </div>

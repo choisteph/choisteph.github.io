@@ -1,7 +1,19 @@
 .project {
+    display: flex;
+    gap: 15px;
+    align-items: center;
     padding-bottom: 15px;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+    /* border-bottom: 1px solid rgba(0, 0, 0, 0.5); */
 }
+
+.project::after {
+    content: " ";
+    flex: 1;
+    align-items: center;
+    height: 5px;
+    color: black;
+}
+
 .project-label {
     display: flex;
     justify-content: flex-start;
@@ -21,4 +33,13 @@
 
 .project-img {
     max-width: 500px;
+}
+
+.project-link {
+    color: black;
+    text-decoration: underline dotted;
+}
+
+.project-link:hover, .project-link:focus {
+    font-weight: 700;
 }
