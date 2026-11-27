@@ -10,8 +10,8 @@ export default function CaseStudy({
   projectSummary,
   projectDeckLink,
   projectCompetencies,
-  projectImg,
-}: ProjectProps) {
+  projectImg
+}: Partial<ProjectProps>) {
   return (
     <div className="case-study-wrapper">
       <div className="case-study">

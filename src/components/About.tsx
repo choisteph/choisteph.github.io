@@ -1,8 +1,8 @@
 import "../styles/about.css";
 import SkillGroup, { type SkillProps } from "./SkillGroup";
-import california from "../assets/california.png";
-import california2 from "../assets/california-2.png";
-import california3 from "../assets/california-3.png";
+// import california from "../assets/california.png";
+// import california2 from "../assets/california-2.png";
+// import california3 from "../assets/california-3.png";
 // import { Slide } from "react-slideshow-image";
 import { motion } from "motion/react";
 import { type RouteTransitionProps } from "../App";
@@ -14,9 +14,9 @@ type CertificationsData = {
 
 type SkillGroupList = SkillProps[];
 
-type SlideProps = {
-  slideUrl: string;
-};
+// type SlideProps = {
+//   slideUrl: string;
+// };
 
 const certs: CertificationsData[] = [
   { certName: "React & TypeScript - The Practical Guide", certYear: "2025" },

@@ -6,11 +6,11 @@ export type ProjectProps = {
   projectName: string;
   projectDetails?: string;
   projectSummary?: string;
-  projectYear?: Date;
+  projectYear: Date;
   projectDeckLink: string;
   projectCompetencies?: string[];
   projectImg?: string;
-  isDeck?: boolean;
+  isDeck: boolean;
 };
 
 export default function Project({
